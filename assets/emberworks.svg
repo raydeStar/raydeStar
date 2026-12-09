@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="216" viewBox="0 0 1040 216" role="img" aria-labelledby="title desc">
+  <title id="title">Emberworks</title>
+  <desc id="desc">Independent AI software laboratory. An amber ember glows above a stack of graphite plates.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2=".15" gradientUnits="objectBoundingBox">
+      <stop stop-color="#24201f"/><stop offset=".61" stop-color="#292220"/><stop offset="1" stop-color="#39251f"/>
+    </linearGradient>
+    <linearGradient id="coal" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#ffda8e"/><stop offset=".5" stop-color="#ff984f"/><stop offset="1" stop-color="#e15436"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#f5bb85" stroke-width="1" opacity=".105"/>
+    </pattern>
+    <linearGradient id="fade"><stop offset=".56" stop-color="white" stop-opacity="0"/><stop offset=".85" stop-color="white" stop-opacity=".95"/></linearGradient>
+    <mask id="gridFade"><rect width="1040" height="216" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="1040" height="216" rx="14" fill="url(#paper)"/>
+  <rect width="1040" height="216" rx="14" fill="url(#grid)" mask="url(#gridFade)"/>
+  <g fill="none" stroke="#bd7e59" stroke-width="1.2" opacity=".34">
+    <path d="m669 215 161-80 160 80m-278 0 118-59 116 59m-73-81 108-54 59 29"/>
+    <path d="m753 216 77-39 78 39m10-82 63-32 59 29"/>
+  </g>
+  <g transform="translate(825 125)" stroke-linejoin="round">
+    <path d="m-75 25 75-36 75 36-75 36z" fill="#392922" stroke="#975c43" stroke-width="2"/>
+    <path d="m-75 15 75-36 75 36-75 36z" fill="#533226" stroke="#bc7654" stroke-width="2"/>
+    <path d="m-75 5 75-36 75 36-75 36z" fill="#322622" stroke="#e29662" stroke-width="2"/>
+    <path d="m-48-5 10-24 20-7 10-24 18 11 9-33 24 37-2 25 13 12-51 26z" fill="url(#coal)"/>
+    <path d="m-48-5 30-31 10-24 1 44 10 38z" fill="#fa9850"/>
+    <path d="m-7-16 17-33 9-33 2 54-18 50z" fill="#ffe0a1"/>
+    <path d="m21-28 20 8 13 12-51 26z" fill="#d66541"/>
+    <path d="m-24-66 3-12 5 8-4 7zm49-32 3-12 5 6-5 10z" fill="#ffc385"/>
+  </g>
+  <text x="50" y="118" fill="#fff2e1" font-family="Georgia, 'Times New Roman', serif" font-size="88" font-weight="bold" letter-spacing="-4.5">Emberworks</text>
+  <path d="M55 157h30" fill="none" stroke="#f29b63" stroke-width="3"/>
+  <text x="101" y="164" fill="#f1b78c" font-family="'Segoe UI', Arial, sans-serif" font-size="20" letter-spacing="2.3">INDEPENDENT AI SOFTWARE LABORATORY</text>
+</svg>
