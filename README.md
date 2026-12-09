@@ -1,109 +1,35 @@
-# Mark Hall, AI engineer: agent reliability and evaluation
+# ![Emberworks](assets/emberworks.svg)
 
-I'm **Mark Hall** (**raydeStar** on GitHub), a senior full-stack engineer who
-builds **agent harnesses and evals that make AI agents measurably reliable**.
-My focus is the part after the demo: proving an agent finishes the job, and
-showing why. In [Sir Thaddeus](https://github.com/raydeStar/sir-thaddeus), the
-same 1.2B local model went from **4/20 to 15/20** on a fresh verified-outcome
-scorecard once the harness gave it the right tools, state and checks, and any
-change that doesn't repeat on unseen tasks gets deleted. In
-[HireZero](https://github.com/raydeStar/HireZero), agents act only through
-approvals bound to the exact version reviewed, with budgets reserved before
-every model call. I work in Python, TypeScript and C#/.NET on Azure, and I've
-had fixes merged into OpenClaw and Unsloth Zoo.
+**Explore. Build. Ship. Repeat.**
 
-[Website & engineering notes](https://markbhall.dev/) ·
-[Explore the Stillwater 3D showcase](https://markbhall.dev/stillwater/) ·
-[LinkedIn](https://www.linkedin.com/in/mhall0808/)
+I’m Mark Hall, a senior full-stack engineer. Emberworks is my independent AI software laboratory, where I explore what one developer can build with AI. Sometimes that means giving a small model the tools to finish a job. Sometimes it means building a dungeon and letting the model narrate what happens when you open the door.
 
-## Featured engineering projects
+[Engineering notes](https://markbhall.dev/) · [X @raydestar](https://x.com/raydestar) · [LinkedIn](https://www.linkedin.com/in/mhall0808/)
 
-### [Sir Thaddeus — Local-first AI assistant](https://github.com/raydeStar/sir-thaddeus)
+## Agents you can put to work
 
-A private AI assistant and agent workspace for Windows. Connect local models
-through LM Studio, Ollama, or another OpenAI-compatible endpoint, then work with
-permissioned MCP tools, durable memory, a Markdown knowledge base, and visible
-execution traces.
+**[Sir Thaddeus](https://github.com/raydeStar/sir-thaddeus)** is a local-first AI assistant with a butler’s manners. Connect a model on your machine, ask it to find something in your files, and see which tools it used and what it found. [Windows release](https://github.com/raydeStar/sir-thaddeus/releases/latest) · [First run](https://github.com/raydeStar/sir-thaddeus/blob/master/docs/FIRST_RUN.md)
 
-Sir Thaddeus is also my testbed for improving what a fixed model can accomplish
-through better tools, retrieval, and verification. The
-[public research method](https://github.com/raydeStar/sir-thaddeus/blob/master/docs/RESEARCH_METHOD.md)
-documents paired experiments, repeat checks, and validation on unseen tasks.
+**[HireZero](https://github.com/raydeStar/HireZero)** gives you a team of AI employees and an owner’s desk to review their work. Try giving Marketing a brief. You approve the job and its spending limit before it writes a private draft. [Hosted demo · Google sign-in](https://app.hirezero.app) · [Run locally](https://github.com/raydeStar/HireZero#build-and-run)
 
-**Built with:** C#/.NET, React, MCP, local LLMs.
+## Games and creative tools
 
-### [Reference Asset Compiler — AI image-to-3D pipeline](https://github.com/raydeStar/reference-asset-compiler)
+**[Grand Adventure Engine](https://github.com/raydeStar/grand-adventure-engine)** runs a multiplayer text RPG in your browser or Discord. In Moonfall, you can talk your way into trouble. The C# engine rolls the dice and remembers the consequences. The AI tells the tale. [Player guide](https://github.com/raydeStar/grand-adventure-engine/blob/master/docs/player-guide.md) · [Self-host with Docker](https://github.com/raydeStar/grand-adventure-engine#run-it-yourself)
 
-A pipeline connecting reference images to 3D assets through Hunyuan3D,
-Blender, and Unreal Engine 5. It brings geometry generation, PBR texturing,
-retopology, rigging, deformation checks, and engine import into a workflow with
-review gates and traceable artifacts.
+**[Framewright](https://github.com/raydeStar/framewright)** is a storyboard and film pre-production studio. Open the sample project, compare two versions of a shot, and pick the frame that belongs in the cut. The studio has a Windows release. Music generation and paired-tablet review are previews. [Download the studio](https://github.com/raydeStar/framewright/releases/latest)
 
-The engineering focus is reproducibility: record which reference, mesh,
-texture, and approval produced each asset. Human visual review remains part of
-the process. Explore [Stillwater](https://markbhall.dev/stillwater/), the browser
-showcase, to see the assets in a Three.js scene.
+**[Reference Asset Compiler](https://github.com/raydeStar/reference-asset-compiler)** takes reference art into Blender and Unreal Engine, with a person reviewing the mesh and paint along the way. Walk through Stillwater to see the assets in a scene, or compile the sample crate with Blender and no AI model. [Explore Stillwater in your browser](https://markbhall.dev/stillwater/) · [Build the crate](https://github.com/raydeStar/reference-asset-compiler/tree/main/examples/crate)
 
-**Built with:** Python, Blender, Hunyuan3D, Unreal Engine 5, Three.js.
+[![Stillwater, a lakeside village built with assets from Reference Asset Compiler](https://markbhall.dev/stillwater/stillwater-teaser-v1.webp)](https://markbhall.dev/stillwater/)
 
-### [Framewright — AI storyboarding & film pre-production](https://github.com/raydeStar/framewright)
+## Experiments you can repeat
 
-A local-first creative workspace for planning shots, maintaining character and
-world references, reviewing generated images, staging 3D scenes, and assembling
-animated takes. Immutable media versions and explicit approvals keep creative
-decisions attached to the work they describe.
+**[Agent Experiment Kit](https://github.com/raydeStar/agent-experiment-kit)** is a Python CLI and CI check for people tuning agents. It compares paired runs and asks whether a gain repeats and holds up on fresh tasks. The synthetic quickstart lets you watch a change pass, then turn down the gain and watch it fail. [Install from PyPI](https://pypi.org/project/agent-experiment-kit/) · [Run the example](https://github.com/raydeStar/agent-experiment-kit#try-it-in-five-minutes)
 
-The architecture combines a .NET backend, a React workspace, SQLite, and
-recoverable provider jobs. The first Windows release is available; individual
-generation integrations have documented preview and validation status.
+On one fresh 20-task scorecard, the same 1.2B local model completed **4/20 tasks on its own and 15/20 with Sir Thaddeus**. That measures what the tools and harness let the model accomplish. On a separate, stabilized MMLU-Pro slice, both scored **10/20**. I publish the limits alongside the wins. [Results and controls](https://github.com/raydeStar/sir-thaddeus#measured-not-guessed) · [Research method](https://github.com/raydeStar/sir-thaddeus/blob/master/docs/RESEARCH_METHOD.md) · [Local Benchmark Runner](https://github.com/raydeStar/local-benchmark-runner-public)
 
-**Built with:** C#/.NET, React, TypeScript, SQLite, ComfyUI adapters.
+## Beyond the lab
 
-### [Local Benchmark Runner — LLM & AI agent evaluation](https://github.com/raydeStar/local-benchmark-runner-public)
+I contribute upstream in Python and TypeScript, alongside my C#/.NET work here. OpenClaw merged my fixes for [relocated Workshop skills](https://github.com/openclaw/openclaw/pull/145396) and [clearer tool validation errors](https://github.com/openclaw/openclaw/pull/172453). Unsloth Zoo merged my fix for [separating streamed reasoning from the answer](https://github.com/unslothai/unsloth-zoo/pull/769).
 
-An evaluation harness designed to reduce benchmark contamination and measure
-verified task completion. It uses fabricated evidence, sealed task banks,
-hashes published before measurement, and statistics that account for related
-test cases. It works with OpenAI-compatible model endpoints.
-
-The public repository includes the methodology and a retired benchmark bank
-for inspecting and reproducing the evaluation process.
-
-**Built with:** Python, paired experiments, deterministic verification.
-
-## More projects
-
-- **[Grand Adventure Engine](https://github.com/raydeStar/grand-adventure-engine)** —
-  A self-hosted AI game master and multiplayer RPG for Discord and the web.
-  A deterministic C# engine owns combat, dice, quests, and persistent state;
-  the language model narrates the results. Includes a WebMCP co-DM workflow
-  with human approval for game-state changes.
-- **[HireZero](https://github.com/raydeStar/HireZero)** —
-  A company of AI employees (Developer, Marketing, Support and CEO) where every
-  push, send, publish or spend waits for the owner's approval of the exact
-  version reviewed, and each model call reserves its budget first. Built with
-  C#/.NET and React. [Try the live demo](https://app.hirezero.app), hosted on Vultr.
-
-## Merged open-source contributions
-
-- **[OpenClaw: fix Workshop skill diagnostics](https://github.com/openclaw/openclaw/pull/145396)** —
-  Fixed full Doctor lint incorrectly flagging relocated skills by resolving
-  their paths against the original filesystem while inspecting a database snapshot.
-- **[Unsloth Zoo: DiffusionGemma reasoning channels](https://github.com/unslothai/unsloth-zoo/pull/769)** —
-  Separated reasoning from answer text in the OpenAI-compatible shim, including
-  streaming markers split across chunk boundaries.
-
-## How I build
-
-- Keep rules, permissions, and state changes in code that can be tested.
-- Make sources, tool actions, approvals, and failure states inspectable.
-- Compare changes against fixed baselines and validate on unseen tasks.
-- Publish limitations alongside results, and distinguish prototypes from releases.
-
-## Writing & contact
-
-I write about local AI, agent architecture, MCP, LLM evaluation, and trustworthy
-software at **[markbhall.dev](https://markbhall.dev/)**. For professional contact,
-find me on **[LinkedIn](https://www.linkedin.com/in/mhall0808/)**.
-
-*Local models. Useful tools. Receipts for the magic.*
+For a look at building a game on a jam clock, I wrote about the knight who kept breaking in *Clanker Heroes*. [Read the MegaJam field notes](https://markbhall.dev/writing/making-clanker-heroes/)
